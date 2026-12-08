@@ -1,9 +1,8 @@
 # Auto-generated GommeHD IP list
 # Source: public Minecraft trackers
 128.140.113.221
-141.95.36.140
 142.132.186.97
-172.169.238.37
+40.78.174.134
 49.12.16.95
 51.89.76.16
 51.89.76.18
